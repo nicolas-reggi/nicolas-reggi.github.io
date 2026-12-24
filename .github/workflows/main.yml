@@ -1,5 +1,6 @@
 name: Deploy to Github Pages
-
+permissions:
+  contents: write
 on: [push]
 
 jobs:
